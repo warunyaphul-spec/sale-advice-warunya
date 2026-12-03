@@ -1,9 +1,9 @@
 import React, { useMemo, useState } from 'react';
-import { BRAND_LOGO_URL, formatBaht, PRODUCTS, PROMO_PRODUCTS } from '../data/catalog';
+import { formatBaht, PRODUCTS, PROMO_PRODUCTS } from '../data/catalog';
 import { TranslationDict } from '../data/i18n';
 import { Language, Quotation, QuotationLineItem } from '../types';
 import { calculateQuotationTotals } from '../utils/storage';
-import { ResilientImage } from './ResilientImage';
+import { BrandLogo } from './BrandLogo';
 
 interface QuotationBuilderViewProps {
   lang: Language;
@@ -370,11 +370,9 @@ export const QuotationBuilderView: React.FC<QuotationBuilderViewProps> = ({
           {/* Document Header */}
           <div className="flex flex-wrap items-start justify-between gap-4 pb-5 border-b-2 border-[#A1000C]">
             <div className="flex items-center gap-3">
-              <ResilientImage
-                src={BRAND_LOGO_URL}
+              <BrandLogo
                 alt={t.brand_title}
-                fallbackIcon="storefront"
-                className="w-14 h-14 rounded-full object-cover border-2 border-[#FDC425] shrink-0"
+                className="w-14 h-14"
               />
               <div>
                 <h3 className="font-headline text-[18px] font-bold text-[#A1000C]">

@@ -1,8 +1,7 @@
 import React from 'react';
-import { BRAND_LOGO_URL } from '../data/catalog';
 import { TranslationDict } from '../data/i18n';
 import { AppTab, Language } from '../types';
-import { ResilientImage } from './ResilientImage';
+import { BrandLogo } from './BrandLogo';
 
 interface AppHeaderProps {
   lang: Language;
@@ -47,11 +46,9 @@ export const AppHeader: React.FC<AppHeaderProps> = ({
       <div className="h-1 bg-[#FDC425] w-full" />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-4 min-w-0">
-          <ResilientImage
-            src={BRAND_LOGO_URL}
+          <BrandLogo
             alt={t.brand_title}
-            fallbackIcon="storefront"
-            className="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-[#FDC425] shrink-0 bg-white"
+            className="w-11 h-11 sm:w-12 sm:h-12"
           />
           <div className="min-w-0">
             <h1 className="font-headline text-[16px] leading-[24px] font-semibold text-white truncate">

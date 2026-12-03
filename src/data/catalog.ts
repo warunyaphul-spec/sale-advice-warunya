@@ -1,10 +1,10 @@
+import p1WholeChicken from '../assets/images/promo_whole_chicken_1796286396678.jpg';
+import p2ChickenGiblets from '../assets/images/promo_chicken_giblets_1796286397389.jpg';
+import p3ChickenThigh from '../assets/images/promo_chicken_thigh_1796286396525.jpg';
+import p4GrilledChicken from '../assets/images/promo_grilled_chicken_1796286398911.jpg';
+import p5EvapChicken from '../assets/images/promo_evap_chicken_1796286397328.jpg';
+import p6BonelessLeg from '../assets/images/promo_boneless_leg_1796286398779.jpg';
 import { CutProduct, PromoProduct } from '../types';
-
-export const BRAND_LOGO_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrDWIno9ArOQLE0-sf311Bas8iXAzW4JYerLtyC4FiowVC6Q4OtgF2dSJD0yf0-2pv4t2z4GeekMV2DjMSwPPZe2jhw-grpOVnwO5Ty8uTgvCLdyJSJX2pqj6iQAZp7YOC530Wjttoaz3MsJmqNBpAVEi36Qkc_sWoavcHjzo03sQ-nvCQrFJMoqRomHGjSGtjyJrZdl7p6IUrUyPG7Fst3iLdts7roBREXeS5lDIMZZXklER6F59wG08j80';
-
-export const PRICE_SHEET_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrAK8Zul68Peo1mNdkpEmM2GIJL9op0AQOO7WA_tg_uRlnZ4cYZHqciBshB3quZAi0e2bK4Uj_5vVLr-zdKotuihtU8k5BMvStbazCzHMqkuPkfjf0M3_DgXK1z6dgANz4BqQ9MS9gVfRf11bLkZ5bJIcN7MmcTWOCmCGgi8Z6tRsHwS2SoR28mwid1ZFf213aDsNCNsY6bVnNkwlDmjckHZb3nxA_XSWCeeBOyZvBwjVxOtelQjBt-z83yo';
 
 export const PROMO_PRODUCTS: PromoProduct[] = [
   {
@@ -17,7 +17,7 @@ export const PROMO_PRODUCTS: PromoProduct[] = [
     badgeMy: 'အထူး 85.- (ပုံမှန် 89.-)',
     price: 85,
     pack: 'ขายส่ง/กก.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrA6kCzkO0hyC3hDaF00Y2l4HNxHjofw5n8_Og8OYudMZ1a6bgqrYbKmIkuD9wXzJrQow3rd8kHRyt5fuW4VSowEc22rl79VArRSqTny1wAm17sVtJRRsiDbbGUFPvdxVxJqocfp5LWlaRh-VH0uaJgur_mnMnmIdN_iDm21TRj74TL-NasmhGKVh3DhkeWILxChfDR4b8Hw8Dbp8J8q5YLTtoYdfZfH3l9kK6zAmDMOgsbCKdVtX-B7IQCk',
+    img: p1WholeChicken,
   },
   {
     code: 'P2',
@@ -29,7 +29,7 @@ export const PROMO_PRODUCTS: PromoProduct[] = [
     badgeMy: 'ပရိုမိုးရှင်း 65.- (ပုံမှန် 75.-)',
     price: 65,
     pack: 'ขายส่ง/กก.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrAdk9VdGztkWK4-L53eqTITlNZG2kYFuAMzZEIdjs9RxFVzTG8F7E0w1-sHXMSH_VsUz997Zz9iDO0i_gLXjkl5VC9Q-ZVyPgPxRXjbmbLr--C4zZ87OqbTCKfhmSeAfY0qyIa3QTa6V1gWOyBUJ_0TeA-qDGvCocrl7GqrQrPCY_Nyop90QqhjZkvB7f45E4mYoyqO5SeKOjg1t1cq6XR8zkRNI3TXmozNFFE9hqR5iBzJIFhzTH0aP0ml',
+    img: p2ChickenGiblets,
   },
   {
     code: 'P3',
@@ -41,7 +41,7 @@ export const PROMO_PRODUCTS: PromoProduct[] = [
     badgeMy: 'သန့်ရှင်း · နိုင်ငံတကာအဆင့်',
     price: 93,
     pack: '5 KG/ถุง',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrBqmEfyyR-KL5_0wuCY3s8MQKxzrgvIWkbX4iH8Xnop1ZWp1rEIK1wjG8-MTPBOfdMwW2VQC_Ok7umlWcaQKqvk9GgrAPzcINOtIN-OdOOmDpL_QC9c6w83b38G35pP-q0E3dgvALS2pcbIGg_Hg1HoQ1NHXiZhmcLW-9jV3OAmUtckeRfn_kaZhy-ZT1fUWE_e1vjjo6ILp8rSKZvv4bXvh-KpSHZpBXi6UMm2x5o51wo_DV79nfD7CNKT',
+    img: p3ChickenThigh,
   },
   {
     code: 'P4',
@@ -53,7 +53,7 @@ export const PROMO_PRODUCTS: PromoProduct[] = [
     badgeMy: 'နူးညံ့ · ဟင်းခတ်အမွှေးအကြိုင်',
     price: 135,
     pack: 'ขายส่ง/กก.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrAR3Vq5oasKD95Z2ax2eqfQcYtczzJ5tXvUefac4B1CgQ_FWVZsDnL4P2FMvmkgC-4qfhxzU9nxc6Kt4rwTtaMa7RUhTawNgtuZOtpzpU28DhSGWU2zCo4JxhsW1vq9eWFMBvlZ7MEeg1LgkKUFodAC80-y2f7-D1LIDwkAXT9KrL46lkdpkZbwJGj75uy7bAHiJAH7wc6VX6HCekwhK9cQfWqFUH9yLxtOGTuRFt22ffWYmBjC3KjxeTla',
+    img: p4GrilledChicken,
   },
   {
     code: 'P5',
@@ -65,7 +65,7 @@ export const PROMO_PRODUCTS: PromoProduct[] = [
     badgeMy: 'EVAP စနစ် · GMP/ISO',
     price: 135,
     pack: 'ขายส่ง/กก.',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrDjaiBSgFvdSeVhaNcY0J1x7KNS83x5BDbyIIhr1kZduPOiHyFsDnQdbyJy6S99xEpazD6tqDl_X3tBFChFKKeR4q-IXfe27glDAmdigUy9VmhogzQ6mGqSHuG40UQiulAo5iv7t4u1HhKw__QlfrBaplm7TYqjxQZvIUcOyQQ2u84e88oAY_1GeNiNUzUoo91-R5mkcLF_ibOXyarzMtef3rA7kbZrNR8s_Ii-0UyHZx6VkuBE4JNGcafb',
+    img: p5EvapChicken,
   },
   {
     code: 'P6',
@@ -77,7 +77,7 @@ export const PROMO_PRODUCTS: PromoProduct[] = [
     badgeMy: 'ကြော်ရန်အသင့် · ကုန်ကျစရိတ်သက်သာ',
     price: 105,
     pack: '5 KG/ถุง',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrBpkrkKmZQp8-WVUyfYF-m4q9PbQJMcPjvWo22zKoMbmCm8s1WASuy5Z18JOue4O2peU-YgObQ7Jhd5Uvs5QDQNwvF88L3k4xN9iZ46IKhlz1cvOQS5qOl8k93cNp-1hVVM44kfQZwU8y0fSyJYvMjIguGViN06BD1TT4OO3itiiiDHLoYwYKgPv2pZbflIJbjAqczsyyVQxLqIgB11BpOlU3Yv2RKp60FhaIX9qarnis0jv0cT1E1VDyh_',
+    img: p6BonelessLeg,
   },
 ];
 

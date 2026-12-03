@@ -3,7 +3,6 @@ import {
   findProductByCode,
   formatBaht,
   getVolumeDiscountRate,
-  PRICE_SHEET_URL,
   PRODUCTS,
   PROMO_PRODUCTS,
 } from '../data/catalog';
@@ -95,15 +94,21 @@ export const CatalogView: React.FC<CatalogViewProps> = ({
           <button
             type="button"
             onClick={() => setShowPriceSheetModal(true)}
-            className="group relative w-16 h-20 rounded-xl border border-[#E5BDB8] overflow-hidden shrink-0 focus-visible:outline-2 focus-visible:outline-[#A1000C]"
+            className="group w-16 h-20 rounded-xl border border-[#E5BDB8] bg-[#FFF0EE] overflow-hidden shrink-0 flex flex-col items-center justify-between p-1.5 hover:border-[#A1000C] focus-visible:outline-2 focus-visible:outline-[#A1000C] transition-colors"
             title="ดูใบราคาอ้างอิง"
           >
-            <ResilientImage
-              src={PRICE_SHEET_URL}
-              alt="ใบราคาชิ้นส่วนไก่นำโชค"
-              fallbackIcon="receipt_long"
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-150"
-            />
+            <div className="w-full h-2.5 rounded-sm bg-[#A1000C] flex items-center justify-center">
+              <span className="text-[7px] font-bold text-[#FDC425] tracking-wider">PRICE</span>
+            </div>
+            <div className="w-full flex flex-col gap-1 px-0.5">
+              <div className="h-1 w-full rounded bg-[#E5BDB8]" />
+              <div className="h-1 w-4/5 rounded bg-[#E5BDB8]" />
+              <div className="h-1 w-full rounded bg-[#E5BDB8]" />
+              <div className="h-1 w-3/4 rounded bg-[#E5BDB8]" />
+            </div>
+            <span className="text-[9px] font-semibold text-[#A1000C] group-hover:underline">
+              15 รายการ
+            </span>
           </button>
           <div className="min-w-0">
             <h2 className="font-headline text-[20px] leading-[28px] font-semibold text-[#281715]">
@@ -435,34 +440,65 @@ export const CatalogView: React.FC<CatalogViewProps> = ({
         </aside>
       </div>
 
-      {/* Price Sheet Lightbox Modal */}
+      {/* Wholesale Price Sheet Modal */}
       {showPriceSheetModal && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4"
           onClick={() => setShowPriceSheetModal(false)}
           role="dialog"
           aria-modal="true"
         >
           <div
-            className="relative max-w-xl w-full bg-white rounded-2xl p-3 border border-[#E5BDB8] shadow-2xl"
+            className="relative max-w-2xl w-full bg-white rounded-2xl p-6 border border-[#E5BDB8] shadow-2xl max-h-[85vh] flex flex-col gap-4"
             onClick={(e) => e.stopPropagation()}
           >
-            <button
-              type="button"
-              onClick={() => setShowPriceSheetModal(false)}
-              aria-label="ปิดรูปใบราคา"
-              className="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/90 text-[#281715] border border-[#E5BDB8] inline-flex items-center justify-center shadow"
-            >
-              <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
-                close
-              </span>
-            </button>
-            <ResilientImage
-              src={PRICE_SHEET_URL}
-              alt="ใบราคาชิ้นส่วนไก่นำโชค (price.jpeg)"
-              fallbackIcon="receipt_long"
-              className="w-full max-h-[80vh] object-contain rounded-xl"
-            />
+            <header className="flex items-start justify-between gap-4 pb-3 border-b border-[#E5BDB8]">
+              <div>
+                <h3 className="font-headline text-[18px] font-bold text-[#A1000C]">
+                  {t.cat_heading}
+                </h3>
+                <p className="text-[13px] text-[#5C403C] mt-0.5">{t.cat_subheading}</p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowPriceSheetModal(false)}
+                aria-label="ปิดหน้าต่าง"
+                className="w-9 h-9 rounded-full bg-[#FFE9E6] text-[#281715] inline-flex items-center justify-center shrink-0 hover:bg-[#FFE2DE]"
+              >
+                <span className="material-symbols-outlined text-[20px]" aria-hidden="true">
+                  close
+                </span>
+              </button>
+            </header>
+
+            <div className="overflow-y-auto pr-1">
+              <table className="w-full text-left border-collapse text-[14px]">
+                <thead>
+                  <tr className="border-b border-[#E5BDB8] bg-[#FFF0EE] text-[12px] font-semibold text-[#5C403C]">
+                    <th className="py-2 px-3">รหัส</th>
+                    <th className="py-2 px-3">รายการชิ้นส่วนไก่</th>
+                    <th className="py-2 px-3 text-right">โปรตีน</th>
+                    <th className="py-2 px-3 text-right">ขนาดบรรจุ</th>
+                    <th className="py-2 px-3 text-right">ราคาขายส่ง</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#FFE9E6]">
+                  {PRODUCTS.map((p) => (
+                    <tr key={p.code} className="hover:bg-[#FFF8F7]">
+                      <td className="py-2 px-3 font-mono font-semibold text-[#785A00]">#{p.code}</td>
+                      <td className="py-2 px-3 font-medium text-[#281715]">{p[lang] || p.th}</td>
+                      <td className="py-2 px-3 text-right font-mono text-[#5C403C] tabular-nums">
+                        {p.protein}g
+                      </td>
+                      <td className="py-2 px-3 text-right text-[#5C403C]">{p.pack}</td>
+                      <td className="py-2 px-3 text-right font-mono font-semibold text-[#A1000C] tabular-nums">
+                        ฿{p.price} {t.per_kg}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       )}

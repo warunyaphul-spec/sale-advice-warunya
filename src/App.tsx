@@ -265,11 +265,15 @@ export default function App() {
   };
 
   const handleResetDemo = () => {
-    localStorage.removeItem(STORAGE_KEYS.LEDGER_INIT);
-    localStorage.removeItem(STORAGE_KEYS.QUOTATIONS_INIT);
-    localStorage.removeItem(STORAGE_KEYS.LEDGER);
-    localStorage.removeItem(STORAGE_KEYS.QUOTATIONS);
-    localStorage.removeItem(STORAGE_KEYS.CART);
+    try {
+      localStorage.removeItem(STORAGE_KEYS.LEDGER_INIT);
+      localStorage.removeItem(STORAGE_KEYS.QUOTATIONS_INIT);
+      localStorage.removeItem(STORAGE_KEYS.LEDGER);
+      localStorage.removeItem(STORAGE_KEYS.QUOTATIONS);
+      localStorage.removeItem(STORAGE_KEYS.CART);
+    } catch {
+      // Ignore storage errors
+    }
     setTransactions(getInitialTransactions());
     setQuotations(getInitialQuotations());
     setCart({ '02': 60, '09': 60 });

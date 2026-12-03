@@ -1,0 +1,687 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>รายการสินค้าทั้งหมด — บริษัท ไก่นำโชค จำกัด</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c4b67647e317fca7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'income': '#15803D',
+        'on-income': '#FFFFFF',
+        'income-container': '#DCFCE7',
+        'on-income-container': '#14532D',
+        'expense': '#B91C1C',
+        'on-expense': '#FFFFFF',
+        'expense-container': '#FEE2E2',
+        'on-expense-container': '#7F1D1D',
+        'brand-gold': '#FDC425',
+        'light-primary': '#A1000C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C81E1E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#785A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC425',
+        'light-on-secondary-container': '#251A00',
+        'light-tertiary': '#00508B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0069B3',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F7',
+        'light-on-background': '#281715',
+        'light-surface': '#FFF8F7',
+        'light-surface-dim': '#F2D3CF',
+        'light-surface-bright': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF0EE',
+        'light-surface-container': '#FFE9E6',
+        'light-surface-container-high': '#FFE2DE',
+        'light-surface-container-highest': '#FBDCD8',
+        'light-on-surface': '#281715',
+        'light-surface-variant': '#FFDAD6',
+        'light-on-surface-variant': '#5C403C',
+        'light-outline': '#906F6B',
+        'light-outline-variant': '#E5BDB8',
+        'light-inverse-surface': '#3F2C29',
+        'light-inverse-on-surface': '#FFEDEA',
+        'light-inverse-primary': '#FFB4AB',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Prompt"', 'sans-serif'],
+        'headline': ['"Prompt"', 'sans-serif'],
+        'title': ['"Noto Sans Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Prompt:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html[lang="my"] body {
+      font-family: "Noto Sans Myanmar", "Noto Sans Thai", sans-serif;
+    }
+  </style>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div id="app-root" class="min-h-screen flex flex-col bg-light-background">
+
+    <!-- Top Brand Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary shadow-sm">
+      <div class="h-1 bg-brand-gold w-full"></div>
+      <div class="max-w-6xl mx-auto px-page-margin sm:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWIno9ArOQLE0-sf311Bas8iXAzW4JYerLtyC4FiowVC6Q4OtgF2dSJD0yf0-2pv4t2z4GeekMV2DjMSwPPZe2jhw-grpOVnwO5Ty8uTgvCLdyJSJX2pqj6iQAZp7YOC530Wjttoaz3MsJmqNBpAVEi36Qkc_sWoavcHjzo03sQ-nvCQrFJMoqRomHGjSGtjyJrZdl7p6IUrUyPG7Fst3iLdts7roBREXeS5lDIMZZXklER6F59wG08j80" alt="โลโก้บริษัท ไก่นำโชค จำกัด" class="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-brand-gold shrink-0 bg-light-surface-container-lowest" data-stitch-original-src="af9f6860d43eb57a===../../uploads/logo1_0-31c1f8.jpg">
+          <div class="min-w-0">
+            <h1 id="brand-title" class="font-headline text-title-md text-light-on-primary truncate" data-design-text-token="title-md">
+              บริษัท ไก่นำโชค จำกัด
+            </h1>
+            <p id="brand-subtitle" class="font-body text-label-md text-light-on-primary/90 truncate" data-design-text-token="label-md">
+              ระบบบันทึกรายรับ-รายจ่าย · ซื้อสินค้า · ใบเสนอราคา
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <div class="inline-flex items-center bg-light-primary-container rounded-md p-0.5 border border-brand-gold/40" role="group" aria-label="เลือกภาษา">
+            <button type="button" onclick="setLanguage(&#39;th&#39;)" id="lang-btn-th" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">ไทย</button>
+            <button type="button" onclick="setLanguage(&#39;en&#39;)" id="lang-btn-en" class="px-gutter-sm py-gutter-xs rounded-sm text-light-on-primary-container font-label text-label-md hover:opacity-80 transition-colors duration-state-change" data-design-text-token="label-md">EN</button>
+            <button type="button" onclick="setLanguage(&#39;my&#39;)" id="lang-btn-my" class="px-gutter-sm py-gutter-xs rounded-sm text-light-on-primary-container font-label text-label-md hover:opacity-80 transition-colors duration-state-change" data-design-text-token="label-md">မြန်မာ</button>
+          </div>
+
+          <button type="button" onclick="openFirebaseModal()" class="hidden md:inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container border border-brand-gold/40 font-label text-label-md hover:opacity-90 transition-colors duration-state-change">
+            <span class="w-2 h-2 rounded-full bg-brand-gold"></span>
+            <span data-design-text-token="label-md">บันทึกในเครื่อง</span>
+          </button>
+
+          <button type="button" onclick="handleGmailSignIn()" data-component-id="button-secondary-icon" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:opacity-95 active:scale-95 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_circle</span>
+            <span id="gmail-btn-text" class="hidden sm:inline" data-design-text-token="label-lg">เข้าสู่ระบบ Gmail</span>
+            <span class="sm:hidden" data-design-text-token="label-lg">Gmail</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Main App Navigation Tabs -->
+      <nav aria-label="เมนูหลัก" class="bg-light-surface-container-lowest border-b border-light-outline-variant text-light-on-surface">
+        <div class="max-w-6xl mx-auto px-page-margin sm:px-gutter-lg flex items-center gap-gutter-xs overflow-x-auto">
+          <a href="../siam-feed-ledger/SiamFeedLedger.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">analytics</span>
+            <span data-i18n="tab_ledger" data-design-text-token="label-lg">สรุปยอด &amp; บันทึกรายการ</span>
+          </a>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-md border-b-2 border-light-primary text-light-primary font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_cart</span>
+            <span data-i18n="tab_catalog" data-design-text-token="label-lg">รายการสินค้าทั้งหมด</span>
+          </span>
+          <a href="../quotation-builder/QuotationBuilder.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+            <span data-i18n="tab_builder" data-design-text-token="label-lg">สร้างใบเสนอราคา</span>
+          </a>
+          <a href="../quotation-list/QuotationList.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_open</span>
+            <span data-i18n="tab_qlist" data-design-text-token="label-lg">ใบเสนอราคาทั้งหมด</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-page-margin sm:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Catalog Hero Banner -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAK8Zul68Peo1mNdkpEmM2GIJL9op0AQOO7WA_tg_uRlnZ4cYZHqciBshB3quZAi0e2bK4Uj_5vVLr-zdKotuihtU8k5BMvStbazCzHMqkuPkfjf0M3_DgXK1z6dgANz4BqQ9MS9gVfRf11bLkZ5bJIcN7MmcTWOCmCGgi8Z6tRsHwS2SoR28mwid1ZFf213aDsNCNsY6bVnNkwlDmjckHZb3nxA_XSWCeeBOyZvBwjVxOtelQjBt-z83yo" alt="ชิ้นส่วนไก่นำโชค" class="w-16 h-20 object-cover rounded-md border border-light-outline-variant shrink-0" data-stitch-original-src="5d60a2f63fb902ae===../../uploads/price-12d0cc.jpg">
+          <div>
+            <h2 data-i18n="cat_heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              รายการสินค้าชิ้นส่วนไก่นำโชคทั้งหมด (อ้างอิง price.jpeg)
+            </h2>
+            <p data-i18n="cat_subheading" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              ไก่สดโปรตีนสูง 15 รายการ พร้อมราคาขายส่งจากใบเสนอราคา — ซื้อ 100 กก.+ ลด 5% · 200 กก.+ ลด 7%
+            </p>
+          </div>
+        </div>
+        <span id="cart-badge-count" class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg tabular-nums" data-design-text-token="label-lg">
+          เลือกแล้ว 0 กก.
+        </span>
+      </section>
+
+      <!-- Featured Promotional Products (from uploaded product-1..6 images) -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-i18n="promo_heading" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">
+            สินค้าแนะนำ &amp; โปรโมชันพิเศษ
+          </h2>
+          <span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">
+            6 รายการยอดนิยม
+          </span>
+        </div>
+        <div id="promo-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- Search & Category Filter -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md shadow-sm flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="relative flex-1 min-w-[220px]">
+          <span class="material-symbols-outlined absolute left-gutter-md top-1/2 -translate-y-1/2 text-light-outline text-title-md" aria-hidden="true">search</span>
+          <input id="search-input" type="search" oninput="renderCatalog()" placeholder="ค้นหาชื่อชิ้นส่วนไก่ หรือ รหัสสินค้า (01-15)..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="หมวดหมู่สินค้า">
+          <button type="button" onclick="setCatFilter(&#39;all&#39;)" id="cat-btn-all" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md" data-design-text-token="label-md">ทั้งหมด (15)</button>
+          <button type="button" onclick="setCatFilter(&#39;breast&#39;)" id="cat-btn-breast" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high" data-design-text-token="label-md">อก / สันใน</button>
+          <button type="button" onclick="setCatFilter(&#39;wing&#39;)" id="cat-btn-wing" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high" data-design-text-token="label-md">ปีกไก่</button>
+          <button type="button" onclick="setCatFilter(&#39;leg&#39;)" id="cat-btn-leg" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high" data-design-text-token="label-md">น่อง / สะโพก</button>
+          <button type="button" onclick="setCatFilter(&#39;other&#39;)" id="cat-btn-other" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high" data-design-text-token="label-md">โครง / ขา / ข้อ</button>
+        </div>
+      </section>
+
+      <!-- Products Grid + Sticky Order Cart -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <div id="catalog-grid" class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-gutter-md">
+          <!-- Populated by JS -->
+        </div>
+
+        <aside class="lg:col-span-4 lg:sticky lg:top-32 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+            <h3 data-i18n="cart_title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">สรุปคำสั่งซื้อสินค้า</h3>
+            <button type="button" onclick="clearCart()" class="font-label text-label-md text-light-error hover:underline" data-i18n="cart_clear" data-design-text-token="label-md">ล้างตะกร้า</button>
+          </header>
+
+          <div id="cart-items-list" class="flex flex-col gap-gutter-sm"></div>
+
+          <div class="px-gutter-sm py-gutter-xs rounded-md bg-light-surface-container-low border border-brand-gold font-label text-label-md text-light-on-surface" data-design-text-token="label-md">
+            โปรโมชัน: 100 กก.+ ลด 5% · 200 กก.+ ลด 7%
+          </div>
+
+          <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-i18n="cart_total_weight" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">น้ำหนักรวม</span>
+              <span id="cart-total-kg" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">0 กก.</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">ราคาก่อนส่วนลด</span>
+              <span id="cart-subtotal-price" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">฿0</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span id="cart-discount-label" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">ส่วนลดปริมาณ (0%)</span>
+              <span id="cart-discount-amount" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">-฿0</span>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+              <span data-i18n="cart_total_amount" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">ยอดรวมทั้งสิ้น</span>
+              <span id="cart-total-price" class="font-headline text-headline-md text-income tabular-nums" data-design-text-token="headline-md">฿0</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+            <button type="button" onclick="checkoutCartToIncome()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">point_of_sale</span>
+              <span data-i18n="cart_save_income" data-design-text-token="label-lg">บันทึกเป็นรายรับ</span>
+            </button>
+            <a href="../quotation-builder/QuotationBuilder.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:opacity-90">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+              <span data-i18n="cart_to_quote" data-design-text-token="label-lg">ไปหน้าสร้างใบเสนอราคา</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Firebase Setup Modal -->
+    <dialog id="firebase-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg max-w-md w-full shadow-lg backdrop:bg-light-scrim/50">
+      <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">เชื่อมต่อ Firebase &amp; Gmail</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">โปรเจกต์: sale-advice-warunya</p>
+        </div>
+        <button type="button" onclick="document.getElementById(&#39;firebase-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-9 h-9 rounded-full inline-flex items-center justify-center bg-light-surface-container text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <form onsubmit="saveFirebaseConfig(event)" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Firebase Web API Key</span>
+          <input id="fb-api-key" type="text" placeholder="AIzaSy..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface">
+        </label>
+        <footer class="flex items-center justify-end gap-gutter-sm">
+          <button type="button" onclick="document.getElementById(&#39;firebase-modal&#39;).close()" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container text-light-on-surface font-label text-label-lg">
+            <span data-design-text-token="label-lg">ปิด</span>
+          </button>
+          <button type="submit" class="px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">บันทึก</span>
+          </button>
+        </footer>
+      </form>
+    </dialog>
+
+    <div id="toast-box" class="fixed top-24 right-4 z-40 hidden px-gutter-md py-gutter-sm rounded-md bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shadow-md">
+      <span id="toast-msg" data-design-text-token="label-lg">บันทึกเรียบร้อย</span>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="66eb9201bbaabcf6===../../uploads/product-1_0-303b22.jpg|||61db90466e78c4da===../../uploads/product-2_0-8fcce7.jpg|||fbe8b29dd74449ca===../../uploads/product-3_0-1eb89d.jpg|||71c821aeff2f914c===../../uploads/product-4_0-1e0c7e.jpg|||af13534a2862fba7===../../uploads/product-5_0-399e2f.jpg|||58118d2343ea5601===../../uploads/product-6_0-a947fe.jpg">
+    (function () {
+      const STORAGE_KEY = 'knc_ledger_transactions_v2';
+      const LANG_KEY = 'knc_lang_v1';
+      const FB_CONFIG_KEY = 'sff_firebase_config_v1';
+      const PROJECT_ID = 'sale-advice-warunya';
+
+      const I18N = {
+        th: {
+          brand_title: 'บริษัท ไก่นำโชค จำกัด',
+          brand_subtitle: 'ระบบบันทึกรายรับ-รายจ่าย · ซื้อสินค้า · ใบเสนอราคา',
+          gmail_btn: 'เข้าสู่ระบบ Gmail',
+          tab_ledger: 'สรุปยอด & บันทึกรายการ',
+          tab_catalog: 'รายการสินค้าทั้งหมด',
+          tab_builder: 'สร้างใบเสนอราคา',
+          tab_qlist: 'ใบเสนอราคาทั้งหมด',
+          cat_heading: 'รายการสินค้าชิ้นส่วนไก่นำโชคทั้งหมด (อ้างอิง price.jpeg)',
+          cat_subheading: 'ไก่สดโปรตีนสูง 15 รายการ พร้อมราคาขายส่งจากใบเสนอราคา — ซื้อ 100 กก.+ ลด 5% · 200 กก.+ ลด 7%',
+          promo_heading: 'สินค้าแนะนำ & โปรโมชันพิเศษ',
+          cart_title: 'สรุปคำสั่งซื้อสินค้า',
+          cart_clear: 'ล้างตะกร้า',
+          cart_total_weight: 'น้ำหนักรวม',
+          cart_total_amount: 'ยอดรวมทั้งสิ้น',
+          cart_save_income: 'บันทึกเป็นรายรับ',
+          cart_to_quote: 'ไปหน้าสร้างใบเสนอราคา'
+        },
+        en: {
+          brand_title: 'Kai Nam Chok Co., Ltd.',
+          brand_subtitle: 'Income & Expense · Chicken Catalog · Quotation',
+          gmail_btn: 'Sign in with Gmail',
+          tab_ledger: 'Summary & Ledger',
+          tab_catalog: 'All Products',
+          tab_builder: 'Create Quotation',
+          tab_qlist: 'All Quotations',
+          cat_heading: 'All Kai Nam Chok Poultry Products (price.jpeg)',
+          cat_subheading: '15 high-protein fresh chicken cuts with wholesale prices — 100+ kg 5% off · 200+ kg 7% off',
+          promo_heading: 'Featured & Promotional Products',
+          cart_title: 'Order Summary',
+          cart_clear: 'Clear',
+          cart_total_weight: 'Total Weight',
+          cart_total_amount: 'Net Total',
+          cart_save_income: 'Record as Income',
+          cart_to_quote: 'Go to Quotation'
+        },
+        my: {
+          brand_title: 'ကုမ္ပဏီ ကိုင်နမ်ချုတ် လီမိတက်',
+          brand_subtitle: 'ဝင်ငွေ/ထွက်ငွေ · ကြက်သားမှာယူရန် · ဈေးနှုန်းလွှာ',
+          gmail_btn: 'Gmail ဖြင့်ဝင်ရန်',
+          tab_ledger: 'အနှစ်ချုပ် & စာရင်းသွင်းရန်',
+          tab_catalog: 'ကုန်ပစ္စည်းများအားလုံး',
+          tab_builder: 'ဈေးနှုန်းလွှာပြုလုပ်ရန်',
+          tab_qlist: 'ဈေးနှုန်းလွှာများအားလုံး',
+          cat_heading: 'ကိုင်နမ်ချုတ် ကြက်သားအစိတ်အပိုင်းများ (price.jpeg)',
+          cat_subheading: 'ပရိုတင်းမြင့် ကြက်သား ၁၅ မျိုး — ၁၀၀ ကီလို+ ၅% လျှော့ · ၂၀၀ ကီလို+ ၇% လျှော့',
+          promo_heading: 'အထူးပရိုမိုးရှင်း ကုန်ပစ္စည်းများ',
+          cart_title: 'မှာယူမှုအနှစ်ချုပ်',
+          cart_clear: 'ရှင်းလင်းရန်',
+          cart_total_weight: 'စုစုပေါင်းအလေးချိန်',
+          cart_total_amount: 'စုစုပေါင်းငွေ',
+          cart_save_income: 'ဝင်ငွေအဖြစ်သိမ်းမည်',
+          cart_to_quote: 'ဈေးနှုန်းလွှာသို့သွားရန်'
+        }
+      };
+
+      const PROMO_PRODUCTS = [
+        { code: 'P1', th: 'ไก่ขุนไหว้เจ้าแช่แข็ง', en: 'Whole Frozen Chicken w/ Giblet', my: 'အေးခဲကြက်တစ်ကောင်လုံး', badge: 'พิเศษ 85.- (ปกติ 89.-)', price: 85, pack: 'ขายส่ง/กก.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrA6kCzkO0hyC3hDaF00Y2l4HNxHjofw5n8_Og8OYudMZ1a6bgqrYbKmIkuD9wXzJrQow3rd8kHRyt5fuW4VSowEc22rl79VArRSqTny1wAm17sVtJRRsiDbbGUFPvdxVxJqocfp5LWlaRh-VH0uaJgur_mnMnmIdN_iDm21TRj74TL-NasmhGKVh3DhkeWILxChfDR4b8Hw8Dbp8J8q5YLTtoYdfZfH3l9kK6zAmDMOgsbCKdVtX-B7IQCk' },
+        { code: 'P2', th: 'เครื่องในผ่าคัดใหญ่', en: 'Cleaned Large Chicken Giblets', my: 'ကြက်အတွင်းကလီစာအကြီး', badge: 'โปรโมชัน 65.- (ปกติ 75.-)', price: 65, pack: 'ขายส่ง/กก.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAdk9VdGztkWK4-L53eqTITlNZG2kYFuAMzZEIdjs9RxFVzTG8F7E0w1-sHXMSH_VsUz997Zz9iDO0i_gLXjkl5VC9Q-ZVyPgPxRXjbmbLr--C4zZ87OqbTCKfhmSeAfY0qyIa3QTa6V1gWOyBUJ_0TeA-qDGvCocrl7GqrQrPCY_Nyop90QqhjZkvB7f45E4mYoyqO5SeKOjg1t1cq6XR8zkRNI3TXmozNFFE9hqR5iBzJIFhzTH0aP0ml' },
+        { code: 'P3', th: 'สะโพกไก่เนื้อมาตรฐานสากล', en: 'Premium Chicken Thigh', my: 'ကြက်တင်ပါးသားသန့်', badge: 'สะอาด มาตรฐานสากล', price: 93, pack: '5 KG/ถุง', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBqmEfyyR-KL5_0wuCY3s8MQKxzrgvIWkbX4iH8Xnop1ZWp1rEIK1wjG8-MTPBOfdMwW2VQC_Ok7umlWcaQKqvk9GgrAPzcINOtIN-OdOOmDpL_QC9c6w83b38G35pP-q0E3dgvALS2pcbIGg_Hg1HoQ1NHXiZhmcLW-9jV3OAmUtckeRfn_kaZhy-ZT1fUWE_e1vjjo6ILp8rSKZvv4bXvh-KpSHZpBXi6UMm2x5o51wo_DV79nfD7CNKT' },
+        { code: 'P4', th: 'ไก่ย่างเขาสวนกลาง (สูตรหมัก)', en: 'Khao Suan Kwang Grilled Chicken', my: 'ခေါ်ဆွန်ကွမ် ကြက်ကင်', badge: 'นุ่ม หนึบ หอมเครื่องเทศ', price: 135, pack: 'ขายส่ง/กก.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAR3Vq5oasKD95Z2ax2eqfQcYtczzJ5tXvUefac4B1CgQ_FWVZsDnL4P2FMvmkgC-4qfhxzU9nxc6Kt4rwTtaMa7RUhTawNgtuZOtpzpU28DhSGWU2zCo4JxhsW1vq9eWFMBvlZ7MEeg1LgkKUFodAC80-y2f7-D1LIDwkAXT9KrL46lkdpkZbwJGj75uy7bAHiJAH7wc6VX6HCekwhK9cQfWqFUH9yLxtOGTuRFt22ffWYmBjC3KjxeTla' },
+        { code: 'P5', th: 'ไก่ย่างเขาสวนกวาง (GMP/ISO)', en: 'Khao Suan Kwang Chicken GMP/ISO', my: 'GMP/ISO ကြက်ကင်', badge: 'ฟาร์มปิด EVAP · GMP/ISO', price: 135, pack: 'ขายส่ง/กก.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDjaiBSgFvdSeVhaNcY0J1x7KNS83x5BDbyIIhr1kZduPOiHyFsDnQdbyJy6S99xEpazD6tqDl_X3tBFChFKKeR4q-IXfe27glDAmdigUy9VmhogzQ6mGqSHuG40UQiulAo5iv7t4u1HhKw__QlfrBaplm7TYqjxQZvIUcOyQQ2u84e88oAY_1GeNiNUzUoo91-R5mkcLF_ibOXyarzMtef3rA7kbZrNR8s_Ii-0UyHZx6VkuBE4JNGcafb' },
+        { code: 'P6', th: 'น่องติดสะโพกเลาะกระดูกหมักเครื่องเทศ', en: 'Marinated Boneless Leg Quarter', my: 'အရိုးထုတ်ပေါင်သားနှပ်', badge: 'พร้อมทอด · ลดต้นทุน', price: 105, pack: '5 KG/ถุง', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBpkrkKmZQp8-WVUyfYF-m4q9PbQJMcPjvWo22zKoMbmCm8s1WASuy5Z18JOue4O2peU-YgObQ7Jhd5Uvs5QDQNwvF88L3k4xN9iZ46IKhlz1cvOQS5qOl8k93cNp-1hVVM44kfQZwU8y0fSyJYvMjIguGViN06BD1TT4OO3itiiiDHLoYwYKgPv2pZbflIJbjAqczsyyVQxLqIgB11BpOlU3Yv2RKp60FhaIX9qarnis0jv0cT1E1VDyh_' }
+      ];
+
+      const PRODUCTS = [
+        { code: '01', cat: 'breast', th: 'อกติดหนัง', en: 'Chicken Breast (Skin-On)', my: 'ရင်ပုံသား (အရေခွံပါ)', protein: 22, price: 74, pack: '5 KG/ถุง' },
+        { code: '02', cat: 'breast', th: 'อกลอกหนัง', en: 'Skinless Chicken Breast', my: 'ရင်ပုံသား (အရေခွံမပါ)', protein: 24, price: 84, pack: '5 KG/ถุง' },
+        { code: '03', cat: 'breast', th: 'สันใน', en: 'Chicken Tenderloin', my: 'အတွင်းသားနု', protein: 25, price: 89, pack: '5 KG/ถุง' },
+        { code: '04', cat: 'wing', th: 'ปีกเต็ม', en: 'Whole Chicken Wing', my: 'ကြက်တောင်ပံအပြည့်', protein: 19, price: 90, pack: '5 KG/ถุง' },
+        { code: '05', cat: 'wing', th: 'ปีกบน', en: 'Wing Drumette', my: 'တောင်ပံအရင်း', protein: 19, price: 79, pack: '5 KG/ถุง' },
+        { code: '06', cat: 'wing', th: 'ปีกกลาง', en: 'Mid Joint Wing', my: 'တောင်ပံအလယ်', protein: 19, price: 123, pack: '5 KG/ถุง' },
+        { code: '07', cat: 'wing', th: 'ปีกปลาย', en: 'Wing Tip', my: 'တောင်ပံအဖျား', protein: 17, price: 103, pack: '5 KG/ถุง' },
+        { code: '08', cat: 'wing', th: 'ปลายปีก', en: 'Winglet Tip', my: 'တောင်ပံဖျားသေး', protein: 16, price: 17, pack: '5 KG/ถุง' },
+        { code: '09', cat: 'leg', th: 'น่องติดสะโพก', en: 'Chicken Leg Quarter', my: 'ပေါင်နှင့်တင်ပါးတွဲ', protein: 19, price: 87, pack: '5 KG/ถุง' },
+        { code: '10', cat: 'leg', th: 'น่อง', en: 'Chicken Drumstick', my: 'ကြက်ပေါင်', protein: 19, price: 82, pack: '5 KG/ถุง' },
+        { code: '11', cat: 'leg', th: 'สะโพก', en: 'Chicken Thigh', my: 'ကြက်တင်ပါး', protein: 18, price: 93, pack: '5 KG/ถุง' },
+        { code: '12', cat: 'other', th: 'โครง', en: 'Chicken Carcass / Frame', my: 'ကြက်ရိုးကိုယ်ထည်', protein: 15, price: 20, pack: '5 KG/ถุง' },
+        { code: '13', cat: 'other', th: 'ขาซี (A/AA)', en: 'Chicken Feet Grade A/AA', my: 'ကြက်ခြေထောက် (A/AA)', protein: 18, price: 47, pack: '5 KG/ถุง' },
+        { code: '14', cat: 'other', th: 'ข้อ (สั้น/เต็ม)', en: 'Chicken Knee Cartilage', my: 'ကြက်အဆစ်', protein: 16, price: 57, pack: '5 KG/ถุง' },
+        { code: '15', cat: 'other', th: 'ขาบี', en: 'Chicken Feet Grade B', my: 'ကြက်ခြေထောက် (B)', protein: 19, price: 58, pack: '5 KG/ถุง' }
+      ];
+
+      function safeReadStorage(key) {
+        try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : null; } catch (e) { return null; }
+      }
+      function safeWriteStorage(key, val) {
+        try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+      }
+      function getLocalDateStr() {
+        const d = new Date();
+        return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+      }
+      function formatBaht(num) {
+        return '฿' + Number(num || 0).toLocaleString('th-TH', { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+      }
+      function getVolumeDiscountRate(totalKg) {
+        if (totalKg >= 200) return 0.07;
+        if (totalKg >= 100) return 0.05;
+        return 0;
+      }
+      function showToast(msg) {
+        const box = document.getElementById('toast-box');
+        const txt = document.getElementById('toast-msg');
+        if (!box || !txt) return;
+        txt.textContent = msg;
+        box.classList.remove('hidden');
+        setTimeout(function () { box.classList.add('hidden'); }, 2600);
+      }
+
+      let currentLang = safeReadStorage(LANG_KEY) || 'th';
+      let catFilter = 'all';
+      let cart = { '02': 60, '09': 60 };
+
+      window.setLanguage = function (lang) {
+        currentLang = I18N[lang] ? lang : 'th';
+        safeWriteStorage(LANG_KEY, currentLang);
+        document.documentElement.setAttribute('lang', currentLang);
+        ['th', 'en', 'my'].forEach(function (l) {
+          const btn = document.getElementById('lang-btn-' + l);
+          if (!btn) return;
+          btn.className = l === currentLang
+            ? 'px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-md transition-colors duration-state-change'
+            : 'px-gutter-sm py-gutter-xs rounded-sm text-light-on-primary-container font-label text-label-md hover:opacity-80 transition-colors duration-state-change';
+        });
+        const dict = I18N[currentLang];
+        document.getElementById('brand-title').textContent = dict.brand_title;
+        document.getElementById('brand-subtitle').textContent = dict.brand_subtitle;
+        const gmailTxt = document.getElementById('gmail-btn-text');
+        if (gmailTxt) gmailTxt.textContent = dict.gmail_btn;
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) el.textContent = dict[key];
+        });
+        renderCatalog();
+      };
+
+      window.setCatFilter = function (cat) {
+        catFilter = cat;
+        ['all', 'breast', 'wing', 'leg', 'other'].forEach(function (c) {
+          const btn = document.getElementById('cat-btn-' + c);
+          if (!btn) return;
+          btn.className = c === cat
+            ? 'px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md'
+            : 'px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-high';
+        });
+        renderCatalog();
+      };
+
+      function findProductByCode(code) {
+        return PRODUCTS.find(function (x) { return x.code === code; }) ||
+               PROMO_PRODUCTS.find(function (x) { return x.code === code; });
+      }
+
+      function renderPromoGrid() {
+        const promoGrid = document.getElementById('promo-grid');
+        if (!promoGrid) return;
+        promoGrid.innerHTML = '';
+        PROMO_PRODUCTS.forEach(function (p) {
+          const qty = cart[p.code] || 0;
+          const pName = p[currentLang] || p.th;
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-elevated');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'elevated');
+          card.className = 'h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col justify-between shadow-sm';
+          card.innerHTML =
+            '<div class="aspect-[4/3] w-full bg-light-surface-container-low overflow-hidden">' +
+              '<img src="' + p.img + '" alt="' + pName + '" class="w-full h-full object-cover">' +
+            '</div>' +
+            '<div class="p-gutter-md flex flex-col justify-between gap-gutter-sm flex-1">' +
+              '<div class="flex flex-col gap-gutter-xs">' +
+                '<div class="flex items-center justify-between gap-gutter-xs">' +
+                  '<span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-md" data-design-text-token="label-md">' + p.code + '</span>' +
+                  '<span class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-md truncate" data-design-text-token="label-md">' + p.badge + '</span>' +
+                '</div>' +
+                '<h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">' + pName + '</h3>' +
+                '<p class="font-headline text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">฿' + p.price + ' <span class="font-body text-label-md text-light-on-surface-variant">/ กก.</span></p>' +
+              '</div>' +
+              '<footer class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">' +
+                '<button type="button" onclick="updateCart(\'' + p.code + '\', -5)" class="w-9 h-9 rounded-md bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high">-5</button>' +
+                '<span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">' + qty + ' กก.</span>' +
+                '<button type="button" onclick="updateCart(\'' + p.code + '\', 5)" class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">+5</button>' +
+              '</footer>' +
+            '</div>';
+          promoGrid.appendChild(card);
+        });
+      }
+
+      window.renderCatalog = function () {
+        renderPromoGrid();
+        const grid = document.getElementById('catalog-grid');
+        const q = (document.getElementById('search-input').value || '').trim().toLowerCase();
+        if (!grid) return;
+        grid.innerHTML = '';
+
+        const filtered = PRODUCTS.filter(function (p) {
+          const matchCat = catFilter === 'all' || p.cat === catFilter;
+          const matchQ = !q || p.th.toLowerCase().includes(q) || p.en.toLowerCase().includes(q) || p.code.includes(q);
+          return matchCat && matchQ;
+        });
+
+        filtered.forEach(function (p) {
+          const qty = cart[p.code] || 0;
+          const pName = p[currentLang] || p.th;
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-elevated');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'elevated');
+          card.className = 'h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-sm shadow-sm';
+          card.innerHTML =
+            '<header class="flex items-start justify-between gap-gutter-xs">' +
+              '<span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-md" data-design-text-token="label-md">' + p.code + '</span>' +
+              '<span class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-md" data-design-text-token="label-md">โปรตีน ' + p.protein + 'g</span>' +
+            '</header>' +
+            '<div class="flex flex-col gap-gutter-xs">' +
+              '<h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">' + pName + '</h3>' +
+              '<p class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">' + p.pack + '</p>' +
+              '<p class="font-headline text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">฿' + p.price + ' <span class="font-body text-label-md text-light-on-surface-variant">/ กก.</span></p>' +
+            '</div>' +
+            '<footer class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">' +
+              '<button type="button" onclick="updateCart(\'' + p.code + '\', -5)" class="w-9 h-9 rounded-md bg-light-surface-container text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-high">-5</button>' +
+              '<span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">' + qty + ' กก.</span>' +
+              '<button type="button" onclick="updateCart(\'' + p.code + '\', 5)" class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">+5</button>' +
+            '</footer>';
+          grid.appendChild(card);
+        });
+        renderCartSummary();
+      };
+
+      window.updateCart = function (code, delta) {
+        const next = Math.max(0, (cart[code] || 0) + delta);
+        if (next === 0) delete cart[code]; else cart[code] = next;
+        renderCatalog();
+      };
+
+      window.clearCart = function () {
+        cart = {};
+        renderCatalog();
+      };
+
+      function renderCartSummary() {
+        const listEl = document.getElementById('cart-items-list');
+        if (!listEl) return;
+        const keys = Object.keys(cart);
+        let totalKg = 0;
+        let subtotal = 0;
+
+        if (keys.length === 0) {
+          listEl.innerHTML = '<p class="font-body text-body-md text-light-on-surface-variant py-gutter-md text-center" data-design-text-token="body-md">ยังไม่ได้เลือกสินค้า (+5 กก. เพื่อเพิ่ม)</p>';
+        } else {
+          listEl.innerHTML = '';
+          keys.forEach(function (code) {
+            const p = findProductByCode(code);
+            if (!p) return;
+            const kg = cart[code];
+            const sub = kg * p.price;
+            totalKg += kg;
+            subtotal += sub;
+            const row = document.createElement('div');
+            row.className = 'flex items-center justify-between gap-gutter-xs text-body-md';
+            row.innerHTML =
+              '<span class="font-body text-body-md text-light-on-surface truncate">' + (p[currentLang] || p.th) + ' (' + kg + ' กก.)</span>' +
+              '<span class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0">' + formatBaht(sub) + '</span>';
+            listEl.appendChild(row);
+          });
+        }
+
+        const rate = getVolumeDiscountRate(totalKg);
+        const discountAmt = Math.round(subtotal * rate);
+        const netTotal = subtotal - discountAmt;
+
+        document.getElementById('cart-badge-count').textContent = 'เลือกแล้ว ' + totalKg + ' กก.';
+        document.getElementById('cart-total-kg').textContent = totalKg + ' กก.';
+        document.getElementById('cart-subtotal-price').textContent = formatBaht(subtotal);
+        document.getElementById('cart-discount-label').textContent = 'ส่วนลดปริมาณ (' + Math.round(rate * 100) + '%)';
+        document.getElementById('cart-discount-amount').textContent = '-' + formatBaht(discountAmt);
+        document.getElementById('cart-total-price').textContent = formatBaht(netTotal);
+      }
+
+      window.checkoutCartToIncome = function () {
+        const keys = Object.keys(cart);
+        if (keys.length === 0) { showToast('กรุณาเลือกสินค้าอย่างน้อย 1 รายการ'); return; }
+        let subtotal = 0, totalKg = 0;
+        const names = [];
+        keys.forEach(function (code) {
+          const p = findProductByCode(code);
+          if (!p) return;
+          totalKg += cart[code];
+          subtotal += cart[code] * p.price;
+          names.push(p.th + ' ' + cart[code] + ' กก.');
+        });
+        const rate = getVolumeDiscountRate(totalKg);
+        const netTotal = subtotal - Math.round(subtotal * rate);
+        const list = safeReadStorage(STORAGE_KEY) || [];
+        list.unshift({
+          id: 'tx-' + Date.now(),
+          date: getLocalDateStr(),
+          type: 'income',
+          category: 'ขายชิ้นส่วนไก่สด',
+          amount: netTotal,
+          note: 'สั่งซื้อสินค้า (' + totalKg + ' กก., ลด ' + Math.round(rate * 100) + '%): ' + names.join(', ')
+        });
+        safeWriteStorage(STORAGE_KEY, list);
+        cart = {};
+        renderCatalog();
+        showToast('บันทึกคำสั่งซื้อเป็นรายรับเรียบร้อย');
+      };
+
+      window.openFirebaseModal = function () {
+        const cfg = safeReadStorage(FB_CONFIG_KEY) || {};
+        document.getElementById('fb-api-key').value = cfg.apiKey || '';
+        const dlg = document.getElementById('firebase-modal');
+        if (dlg && typeof dlg.showModal === 'function') dlg.showModal();
+      };
+      window.saveFirebaseConfig = function (e) {
+        e.preventDefault();
+        const apiKey = document.getElementById('fb-api-key').value.trim();
+        if (!apiKey) return;
+        safeWriteStorage(FB_CONFIG_KEY, { apiKey: apiKey });
+        document.getElementById('firebase-modal').close();
+        showToast('บันทึก API Key สำหรับ ' + PROJECT_ID + ' แล้ว');
+      };
+      window.handleGmailSignIn = function () {
+        const cfg = safeReadStorage(FB_CONFIG_KEY);
+        if (!cfg || !cfg.apiKey) { openFirebaseModal(); return; }
+        if (typeof firebase !== 'undefined') {
+          if (!firebase.apps.length) {
+            firebase.initializeApp({ apiKey: cfg.apiKey, authDomain: PROJECT_ID + '.firebaseapp.com', projectId: PROJECT_ID });
+          }
+          firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider()).then(function () {
+            showToast('เข้าสู่ระบบด้วย Gmail สำเร็จ');
+          }).catch(function () {
+            showToast('ไม่สามารถเปิดหน้าต่างเข้าสู่ระบบ Gmail ได้');
+          });
+        }
+      };
+
+      setLanguage(currentLang);
+    })();
+  </script>
+
+
+</body></html>
